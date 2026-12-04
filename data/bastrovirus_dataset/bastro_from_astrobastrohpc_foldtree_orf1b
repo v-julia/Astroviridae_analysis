@@ -1,0 +1,121 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=19;
+	taxlabels
+	'KU318317|Bastrovirus-3|Homo-sapiens|cand_0104'
+	'KU318321|Bastrovirus-7|Homo-sapiens|cand_0092'
+	'KX907133|Bastrovirus/VietNam/Bat/16715_78|Chiroptera|cand_0137'
+	'LC577871|Porcine-bastrovirus|Sus-scrofa|cand_0083'
+	'MF042208|Bastrovirus-Brazil/sewage|NA|cand_0004'
+	'MT549857|Bastrovirus-Rat/78|Rattus-norvegicus|cand_0006'
+	'MT568535|Pyongtaek-Culex-bastrovirus|Culex-tritaeniorhynchus|cand_0077'
+	'NP_056779.1|Hepatitis_E_virus'
+	'OR270284|Culex-Bastrovirus-like-virus|Gonidea-angulata|cand_0119'
+	'PP211344|Bastrovirus-BAS-3|Rattus-norvegicus|cand_0034'
+	'PQ541169|Miniopterus-inflatus-bastrovirus|Miniopterus-inflatus|cand_0040'
+	'PV605202|Astroviridae-sp.|Suncus-murinus|cand_0113'
+	'YP_004464929.1|Cutthroat_trout_virus'
+	'YP_006576507.1|Chirohepevirus_eptesici'
+	'YP_009001465.1|Avian_hepatitis_E_virus'
+	'YP_009553211.1|Sogatella_furcifera_hepelike_virus'
+	'YP_009553650.1|Rana_hepevirus'
+	'YP_010799168.1|Paslahepevirus_balayani'
+	'YP_010799312.1|Rocahepevirus_ratti'
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] (((((((('YP_010799168.1|Paslahepevirus_balayani'[&!color=#9966ff]:0.11765,'NP_056779.1|Hepatitis_E_virus'[&!color=#9966ff]:0.24605)[&!color=#9966ff]:0.04396,'YP_010799312.1|Rocahepevirus_ratti'[&!color=#9966ff]:0.28764)[&!color=#9966ff]:0.04265,'YP_006576507.1|Chirohepevirus_eptesici'[&!color=#9966ff]:0.3498)[&!color=#9966ff]:0.03145,'YP_009001465.1|Avian_hepatitis_E_virus'[&!color=#9966ff]:0.24052)[&!color=#9966ff]:0.14617,'YP_004464929.1|Cutthroat_trout_virus'[&!color=#9966ff]:0.58479)[&!color=#9966ff]:0.30726,(((('OR270284|Culex-Bastrovirus-like-virus|Gonidea-angulata|cand_0119':0.15318,'MF042208|Bastrovirus-Brazil/sewage|NA|cand_0004':0.26062):0.08399,'PV605202|Astroviridae-sp.|Suncus-murinus|cand_0113':0.41266):0.05324,'MT568535|Pyongtaek-Culex-bastrovirus|Culex-tritaeniorhynchus|cand_0077':0.27589):0.09923,'YP_009553211.1|Sogatella_furcifera_hepelike_virus'[&!color=#9966ff]:0.68845):0.17556):0.02403,((((('MT549857|Bastrovirus-Rat/78|Rattus-norvegicus|cand_0006':0.02959,'PP211344|Bastrovirus-BAS-3|Rattus-norvegicus|cand_0034':0.14241):0.2689,'LC577871|Porcine-bastrovirus|Sus-scrofa|cand_0083':0.3142):0.03385,'PQ541169|Miniopterus-inflatus-bastrovirus|Miniopterus-inflatus|cand_0040':0.2283):0.01541,'KX907133|Bastrovirus/VietNam/Bat/16715_78|Chiroptera|cand_0137':0.20527):0.23351,'YP_009553650.1|Rana_hepevirus'[&!color=#9966ff]:0.55796):0.07912):0.16289,('KU318321|Bastrovirus-7|Homo-sapiens|cand_0092':0.02885,'KU318317|Bastrovirus-3|Homo-sapiens|cand_0104':0.17745):0.44793);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute=null;
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=17;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=false;
+	set trees.orderType="increasing";
+	set trees.rooting=false;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+

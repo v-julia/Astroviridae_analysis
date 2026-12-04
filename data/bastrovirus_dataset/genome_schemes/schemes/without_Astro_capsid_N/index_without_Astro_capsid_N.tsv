@@ -1,0 +1,18 @@
+record_name	short_name	label	has_domain	png
+KX907131	KX907131_Bastrovirus/VietNam/Bat/16715_30_Bat	KX907131.1 | Bastrovirus/VietNam/Bat/16715_30 | Bat | isolate 16715_30 | VNM | 2014-11-14 | feces	False	KX907131_scheme.png
+KX907135	KX907135_Bastrovirus-like_virus/VietNam/Bat/17819_21_Bat	KX907135.1 | Bastrovirus-like_virus/VietNam/Bat/17819_21 | Bat | isolate 17819_21 | VNM | 2014-11-12 | feces	False	KX907135_scheme.png
+MF042208	MF042208_BastrovirusBrazil/sewage	MF042208.1 | Bastrovirus Brazil/sewage | isolate Brazil/Sewage | BRA | 2015-08 | raw sewage	False	MF042208_scheme.png
+MH188020	MH188020_CulexBastrovirus-likevirus_Culex_sp.	MH188020.1 | Culex Bastrovirus-like virus | Culex sp. (mosquito) | USA | 2016-07-02	False	MH188020_scheme.png
+MT568535	MT568535_PyongtaekCulexbastrovirus_Culex_tritaeniorhynchus	MT568535.1 | Pyongtaek Culex bastrovirus | Culex tritaeniorhynchus | isolate -like virus A18.1505 | KOR | 2018-06-27 | a pool of 16 Culex tritaeniorhynchus mosquitoes	False	MT568535_scheme.png
+MT766313	MT766313_Microbatbastrovirus_Vespadelus_regulus	MT766313.1 | Microbat bastrovirus | Vespadelus regulus | isolate Vr2 | AUS | 2017	False	MT766313_scheme.png
+NC_032426	NC_032426_Bastrovirus-like_virus/VietNam/Bat/17819_21_Bat	NC_032426.1 | Bastrovirus-like_virus/VietNam/Bat/17819_21 | Bat | isolate 17819_21 | VNM | 2014-11-12 | feces	False	NC_032426_scheme.png
+NC_040647	NC_040647_CulexBastrovirus-likevirus_Culex_sp.	NC_040647.1 | Culex Bastrovirus-like virus | Culex sp. (mosquito) | USA | 2016-07-02	False	NC_040647_scheme.png
+ON304005	ON304005_Avianassociatedbastrovirus2_Turdus_philomelos	ON304005.1 | Avian associated bastrovirus 2 | Turdus philomelos | isolate TUPH | LAO | 2020-11_2020-12	False	ON304005_scheme.png
+OQ599876	OQ599876_Asiatictoadbastrovirus_Bufo_gargarizans	OQ599876.1 | Asiatic toad bastrovirus | Bufo gargarizans | isolate CZF1 | CHN | 2022-04	False	OQ599876_scheme.png
+OQ802713	OQ802713_Jingmenbatbastrovirus1_Miniopterus_schreibersii	OQ802713.1 | Jingmen bat bastrovirus 1 | Miniopterus schreibersii | isolate JM_Mi.schreibersii_bastro_1 | CHN | 2016_2017	False	OQ802713_scheme.png
+OQ835729	OQ835729_Bastrovirus_Homo_sapiens	OQ835729.1 | Bastrovirus sp. | Homo sapiens | CMR | 2017-11 | plasma from male	False	OQ835729_scheme.png
+OR270284	OR270284_CulexBastrovirus-likevirus_Gonidea_angulata	OR270284.1 | Culex Bastrovirus-like virus | Gonidea angulata | isolate OGH01 | USA | 2018-07-25 | hemolymph	False	OR270284_scheme.png
+OR439362	OR439362_Batbastrovirus_Rhinolophus_affinis	OR439362.1 | Bat bastrovirus | Rhinolophus affinis | isolate BastroV-HMU-6 | CHN | 2015-10 | anal swab	False	OR439362_scheme.png
+PQ055523	PQ055523_CulexBastrovirus-likevirus_Procambarus_clarkii	PQ055523.1 | Culex Bastrovirus-like virus | Procambarus clarkii | isolate QJ5MS2918 | CHN | 2021-05-15	False	PQ055523_scheme.png
+PQ161557	PQ161557_BastrovirusBrazil/sewage_Lampsilis_pectorosa	PQ161557.1 | Bastrovirus Brazil/sewage | Lampsilis pectorosa | isolate CS26 | USA | 2021-10-25 | freshwater mussel tissue biopsies	False	PQ161557_scheme.png
+PV605202	PV605202_Astroviridae_Suncus_murinus	PV605202.1 | Astroviridae sp. | Suncus murinus | isolate 22AP075 | CHN | 2022	False	PV605202_scheme.png
