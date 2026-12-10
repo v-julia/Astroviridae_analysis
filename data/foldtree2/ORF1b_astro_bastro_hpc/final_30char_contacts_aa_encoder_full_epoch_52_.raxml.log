@@ -7,13 +7,14 @@ Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!
 
 System: Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz, 32 cores, 251 GB RAM
 
-RAxML-NG was called at 03-Dec-2026 16:16:20 as follows:
+RAxML-NG was called at 04-Dec-2026 16:46:56 as follows:
 
-/home/aleshina/.conda/envs/foldtree2-cpu/lib/python3.10/site-packages/foldtree2/raxml-ng/raxml-ng --model MULTI30_GTR{/home/aleshina/foldtree2/models/production/30char_minimal_decoder/final_30char_contacts_aa_encoder_full_epoch_52_submat.txt}+I --seed 12345 --threads auto{4} --workers auto --msa /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52encoded.ASCIIaln.txt.raxml_aln.fasta --prefix /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_
+/home/aleshina/.conda/envs/foldtree2-cpu/lib/python3.10/site-packages/foldtree2/raxml-ng/raxml-ng --model MULTI30_GTR{/home/aleshina/foldtree2/models/production/30char_minimal_decoder/final_30char_contacts_aa_encoder_full_epoch_52_submat.txt}+I --seed 12345 --threads auto{4} --workers auto --msa /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52encoded.ASCIIaln.txt.raxml_aln.fasta --prefix /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_ --force perf_threads --bs-trees 20 --bs-metric fbp --all
 
 Analysis options:
-  run mode: ML tree search
+  run mode: ML tree search + bootstrapping (Felsenstein Bootstrap)
   start tree(s): random (10) + parsimony (10)
+  bootstrap replicates: parsimony (20)
   random seed: 12345
   tip-inner: OFF
   pattern compression: ON
@@ -27,16 +28,18 @@ Analysis options:
   SIMD kernels: AVX2
   parallelization: coarse-grained (auto), PTHREADS (auto)
 
-[00:00:00] Reading alignment from file: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52encoded.ASCIIaln.txt.raxml_aln.fasta
-[00:00:00] Loaded alignment with 148 taxa and 1887 sites
+WARNING: Running in FORCE mode: some safety checks are disabled!
 
-Alignment comprises 1 partitions and 1583 patterns
+[00:00:00] Reading alignment from file: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52encoded.ASCIIaln.txt.raxml_aln.fasta
+[00:00:00] Loaded alignment with 148 taxa and 1782 sites
+
+Alignment comprises 1 partitions and 1559 patterns
 
 Partition 0: noname
 Model: MULTI30_GTR{0.02921/0.037083/0.030648/0.091674/0.035523/0.03109/0.058567/0.036928/0.041917/0.025293/0.048076/0.035628/0.052329/0.037213/0.032194/0.027806/0.129167/0.054431/0.034539/0.03839/0.033578/0.024877/0.02871/0.04951/0.079411/0.029139/0.040833/0.029448/0.053557/0.045676/0.032307/0.02666/0.026903/0.031003/0.025244/0.042916/0.022675/0.044313/0.032179/0.038827/0.021974/0.020865/0.023851/0.078324/0.030948/0.021889/0.021843/0.030389/0.048672/0.047278/0.019204/0.036048/0.030503/0.019336/0.025691/0.025841/0.030216/0.02355/0.037387/0.032204/0.021988/0.022448/0.08165/0.022676/0.05091/0.029154/0.045531/0.017473/0.02025/0.020222/0.056156/0.034761/0.019231/0.013323/0.031298/0.104472/0.082017/0.015315/0.068291/0.025071/0.020498/0.016351/0.021948/0.030511/0.031133/0.0312/0.032568/0.031459/0.022145/0.029974/0.020939/0.032377/0.022495/0.02723/0.027651/0.039141/0.025108/0.030521/0.026822/0.026841/0.023043/0.022137/0.022442/0.031527/0.023473/0.029898/0.028045/0.031317/0.047205/0.032138/0.061681/0.021415/0.041699/0.037061/0.069918/0.016951/0.027169/0.022702/0.030266/0.063616/0.031665/0.022898/0.06672/0.040699/0.022322/0.033752/0.018684/0.016686/0.029196/0.051286/0.04883/0.034829/0.028055/0.029192/0.036712/0.052484/0.046203/0.034284/0.077441/0.015762/0.065818/0.022118/0.022838/0.053031/0.030869/0.025526/0.026532/0.030815/0.01754/0.026654/0.01656/0.014116/0.0314/0.04813/0.021283/0.037066/0.031459/0.036573/0.091373/0.048027/0.024151/0.028543/0.047108/0.119034/0.05695/0.031531/0.017909/0.032522/0.028982/0.042487/0.024455/0.042599/0.030511/0.035772/0.041941/0.032696/0.028469/0.059454/0.029255/0.076419/0.037394/0.085821/0.022573/0.072611/0.017956/0.065006/0.023152/0.050019/0.036702/0.036058/0.022218/0.054761/0.050867/0.036746/0.030823/0.019662/0.017141/0.039008/0.028441/0.041136/0.032165/0.082298/0.036624/0.068275/0.022561/0.096511/0.034792/0.071489/0.017544/0.019703/0.020019/0.052783/0.036515/0.018954/0.013223/0.031923/0.066868/0.050267/0.017572/0.10089/0.025666/0.020716/0.017159/0.020738/0.035904/0.010869/0.034153/0.0156/0.028588/0.062712/0.034731/0.01887/0.030057/0.037789/0.02213/0.026557/0.011778/0.010557/0.03769/0.032523/0.024585/0.037096/0.049706/0.035299/0.04684/0.034508/0.133789/0.017708/0.009209/0.018867/0.055176/0.035778/0.012925/0.024166/0.034784/0.101308/0.117254/0.016166/0.056769/0.049557/0.018476/0.027552/0.019686/0.02543/0.044521/0.039581/0.021311/0.032453/0.030003/0.055797/0.033586/0.034168/0.031572/0.037228/0.028399/0.032645/0.040709/0.043686/0.028727/0.061531/0.0377/0.132559/0.02266/0.0133/0.020674/0.044646/0.048007/0.017022/0.029447/0.038947/0.083486/0.087236/0.017806/0.082633/0.062004/0.020191/0.033721/0.020602/0.034702/0.114338/0.027682/0.021443/0.060128/0.251395/0.230951/0.024905/0.019621/0.015975/0.034997/0.021896/0.045248/0.029528/0.044135/0.032471/0.036485/0.029543/0.020688/0.026686/0.162436/0.085208/0.021845/0.009498/0.009162/0.034258/0.028578/0.021825/0.040186/0.024515/0.032636/0.029033/0.018691/0.03227/0.029127/0.029028/0.016077/0.018771/0.018914/0.058455/0.021299/0.031721/0.029211/0.035263/0.047577/0.032591/0.028744/0.021484/0.022123/0.031216/0.063429/0.060285/0.017262/0.040354/0.028246/0.017271/0.021938/0.019785/0.028236/0.04915/0.046603/0.042095/0.042315/0.032416/0.027872/0.044315/0.113707/0.027394/0.05165/0.029166/0.049912/0.154939/0.024626/0.014929/0.012803/0.034657/0.025324/0.03238/0.030969/0.035165/0.032255/0.043119/0.02511/0.021807/0.023862/0.035025/0.015883/0.062053/0.029363/0.054495/0.032731/0.025184/0.033833/0.031882/0.018558/0.034488/0.040346/0.020101/0.031571/0.0203/0.029666/0.161036/0.014088/0.047721/0.043738/0.017633/0.024884/0.020349/0.026454/0.014343/0.037606/0.049975/0.017745/0.027158/0.020799/0.021416/0.019282/0.028835/0.032658/0.039702/0.044136/0.031709/0.030171/0.024245/0.020249/0.021455/0.045841/0.027602/0.063614/0.029267/0.032866/0.030778/0.028268/0.030217/0.037091/0.04822/0.037191}+FU{0.010568/0.061967/0.056818/0.085023/0.028785/0.021397/0.019943/0.013757/0.032106/0.034478/0.019052/0.008212/0.028202/0.00963/0.022434/0.06399/0.037359/0.011973/0.008423/0.022837/0.016948/0.008127/0.026998/0.054863/0.033592/0.029384/0.053961/0.033566/0.138093/0.007516}+I
-Alignment sites / patterns: 1887 / 1583
-Gaps: 73.89 %
-Invariant sites: 27.50 %
+Alignment sites / patterns: 1782 / 1559
+Gaps: 72.35 %
+Invariant sites: 22.33 %
 
 
 NOTE: Binary MSA file created: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.rba
@@ -48,265 +51,80 @@ Parallelization scheme autoconfig: 2 worker(s) x 2 thread(s)
 Parallel parsimony with 4 threads
 Parallel reduction/worker buffer size: 1 KB  / 0 KB
 
-[00:00:00] Data distribution: max. partitions/sites/weight per thread: 1 / 792 / 23760
-[00:00:00] Data distribution: max. searches per worker: 10
+[00:00:00] Data distribution: max. partitions/sites/weight per thread: 1 / 780 / 23400
+[00:00:00] Data distribution: max. searches per worker: 20
 
 Starting ML tree search with 20 distinct starting trees
 
-[00:00:00 -193871.770594] Initial branch length optimization
-[00:00:00 -167876.808507] Model parameter optimization (eps = 10.000000)
-[00:00:04 -167770.212903] AUTODETECT spr round 1 (radius: 5)
-[00:00:14 -148009.904052] AUTODETECT spr round 2 (radius: 10)
-[00:00:30 -140515.461615] AUTODETECT spr round 3 (radius: 15)
-[00:00:55 -139110.070838] AUTODETECT spr round 4 (radius: 20)
-[00:01:18 -139109.696903] AUTODETECT spr round 5 (radius: 25)
-[00:01:33 -139109.578618] SPR radius for FAST iterations: 25 (autodetect)
-[00:01:33 -139109.578618] Model parameter optimization (eps = 3.000000)
-[00:01:35 -139103.191348] FAST spr round 1 (radius: 25)
-[00:01:54 -136632.136220] FAST spr round 2 (radius: 25)
-[00:02:05 -136523.148576] FAST spr round 3 (radius: 25)
-[00:02:13 -136508.467058] FAST spr round 4 (radius: 25)
-[00:02:21 -136497.987567] FAST spr round 5 (radius: 25)
-[00:02:29 -136491.406939] Model parameter optimization (eps = 1.000000)
-[00:02:29 -136491.058273] SLOW spr round 1 (radius: 5)
-[00:02:48 -136467.227538] SLOW spr round 2 (radius: 5)
-[00:03:04 -136444.409954] SLOW spr round 3 (radius: 5)
-[00:03:18 -136439.855503] SLOW spr round 4 (radius: 10)
-[00:03:32 -136439.853529] SLOW spr round 5 (radius: 15)
-[00:04:00 -136439.853525] SLOW spr round 6 (radius: 20)
-[00:04:28 -136439.853525] SLOW spr round 7 (radius: 25)
-[00:04:33] [worker #1] ML tree search #2, logLikelihood: -136456.915227
-[00:04:37 -136439.853525] Model parameter optimization (eps = 0.100000)
+[00:04:06] [worker #1] ML tree search #2, logLikelihood: -136482.648852
+[00:04:26] [worker #0] ML tree search #1, logLikelihood: -136481.390812
+[00:08:41] [worker #1] ML tree search #4, logLikelihood: -136482.194259
+[00:08:50] [worker #0] ML tree search #3, logLikelihood: -136480.780664
+[00:13:14] [worker #1] ML tree search #6, logLikelihood: -136500.624408
+[00:13:28] [worker #0] ML tree search #5, logLikelihood: -136494.755490
+[00:17:48] [worker #1] ML tree search #8, logLikelihood: -136479.427208
+[00:18:07] [worker #0] ML tree search #7, logLikelihood: -136511.494515
+[00:22:17] [worker #1] ML tree search #10, logLikelihood: -136482.666062
+[00:22:50] [worker #0] ML tree search #9, logLikelihood: -136479.255360
+[00:25:11] [worker #1] ML tree search #12, logLikelihood: -136481.863322
+[00:26:54] [worker #0] ML tree search #11, logLikelihood: -136511.363700
+[00:28:31] [worker #1] ML tree search #14, logLikelihood: -136489.514952
+[00:30:29] [worker #0] ML tree search #13, logLikelihood: -136479.679524
+[00:32:09] [worker #1] ML tree search #16, logLikelihood: -136492.367253
+[00:33:22] [worker #0] ML tree search #15, logLikelihood: -136487.134383
+[00:36:14] [worker #1] ML tree search #18, logLikelihood: -136478.358964
+[00:36:56] [worker #0] ML tree search #17, logLikelihood: -136478.554393
+[00:40:19] [worker #1] ML tree search #20, logLikelihood: -136478.162049
+[00:40:50] [worker #0] ML tree search #19, logLikelihood: -136488.220171
 
-[00:04:38] [worker #0] ML tree search #1, logLikelihood: -136439.841113
+[00:40:50] ML tree search completed, best tree logLH: -136478.162049
 
-[00:04:38 -195221.187440] Initial branch length optimization
-[00:04:39 -168385.119606] Model parameter optimization (eps = 10.000000)
-[00:04:43 -168274.739107] AUTODETECT spr round 1 (radius: 5)
-[00:04:51 -148787.371977] AUTODETECT spr round 2 (radius: 10)
-[00:05:11 -139442.721435] AUTODETECT spr round 3 (radius: 15)
-[00:05:40 -138828.076903] AUTODETECT spr round 4 (radius: 20)
-[00:06:07 -138827.571608] AUTODETECT spr round 5 (radius: 25)
-[00:06:18 -138827.491886] SPR radius for FAST iterations: 20 (autodetect)
-[00:06:18 -138827.491886] Model parameter optimization (eps = 3.000000)
-[00:06:20 -138820.582496] FAST spr round 1 (radius: 20)
-[00:06:37 -136575.723013] FAST spr round 2 (radius: 20)
-[00:06:48 -136509.173539] FAST spr round 3 (radius: 20)
-[00:06:56 -136502.476796] Model parameter optimization (eps = 1.000000)
-[00:06:56 -136502.399599] SLOW spr round 1 (radius: 5)
-[00:07:15 -136473.676597] SLOW spr round 2 (radius: 5)
-[00:07:31 -136469.788123] SLOW spr round 3 (radius: 10)
-[00:07:45 -136469.786270] SLOW spr round 4 (radius: 15)
-[00:08:13 -136469.786267] SLOW spr round 5 (radius: 20)
-[00:08:41 -136469.786267] SLOW spr round 6 (radius: 25)
-[00:08:51 -136469.786267] Model parameter optimization (eps = 0.100000)
+[00:40:50] Starting bootstrapping analysis with 20 replicates.
 
-[00:08:51] [worker #0] ML tree search #3, logLikelihood: -136469.785992
-
-[00:08:51 -194665.468484] Initial branch length optimization
-[00:08:52 -168063.874095] Model parameter optimization (eps = 10.000000)
-[00:08:56 -167953.146391] AUTODETECT spr round 1 (radius: 5)
-[00:09:05 -148695.504433] AUTODETECT spr round 2 (radius: 10)
-[00:09:11] [worker #1] ML tree search #4, logLikelihood: -136465.303804
-[00:09:28 -141018.022829] AUTODETECT spr round 3 (radius: 15)
-[00:09:56 -139648.702787] AUTODETECT spr round 4 (radius: 20)
-[00:10:18 -139647.645195] AUTODETECT spr round 5 (radius: 25)
-[00:10:33 -139647.555689] SPR radius for FAST iterations: 20 (autodetect)
-[00:10:33 -139647.555689] Model parameter optimization (eps = 3.000000)
-[00:10:34 -139642.530452] FAST spr round 1 (radius: 20)
-[00:10:52 -136666.966603] FAST spr round 2 (radius: 20)
-[00:11:04 -136537.909832] FAST spr round 3 (radius: 20)
-[00:11:13 -136512.923982] FAST spr round 4 (radius: 20)
-[00:11:21 -136498.201620] FAST spr round 5 (radius: 20)
-[00:11:29 -136483.254547] FAST spr round 6 (radius: 20)
-[00:11:37 -136478.676563] Model parameter optimization (eps = 1.000000)
-[00:11:37 -136478.390772] SLOW spr round 1 (radius: 5)
-[00:11:56 -136456.243383] SLOW spr round 2 (radius: 5)
-[00:12:12 -136452.862091] SLOW spr round 3 (radius: 10)
-[00:12:26 -136452.859151] SLOW spr round 4 (radius: 15)
-[00:12:53 -136452.859143] SLOW spr round 5 (radius: 20)
-[00:13:21 -136452.859143] SLOW spr round 6 (radius: 25)
-[00:13:34 -136452.859143] Model parameter optimization (eps = 0.100000)
-
-[00:13:35] [worker #0] ML tree search #5, logLikelihood: -136452.851624
-
-[00:13:35 -195817.763523] Initial branch length optimization
-[00:13:36 -168678.246374] Model parameter optimization (eps = 10.000000)
-[00:13:40 -168563.863827] AUTODETECT spr round 1 (radius: 5)
-[00:13:49 -150260.760790] AUTODETECT spr round 2 (radius: 10)
-[00:14:06] [worker #1] ML tree search #6, logLikelihood: -136445.570888
-[00:14:09 -140060.567354] AUTODETECT spr round 3 (radius: 15)
-[00:14:43 -138971.304077] AUTODETECT spr round 4 (radius: 20)
-[00:15:06 -138970.767470] AUTODETECT spr round 5 (radius: 25)
-[00:15:20 -138970.711790] SPR radius for FAST iterations: 20 (autodetect)
-[00:15:20 -138970.711790] Model parameter optimization (eps = 3.000000)
-[00:15:21 -138965.689582] FAST spr round 1 (radius: 20)
-[00:15:39 -136657.104470] FAST spr round 2 (radius: 20)
-[00:15:51 -136519.438537] FAST spr round 3 (radius: 20)
-[00:16:00 -136505.630626] FAST spr round 4 (radius: 20)
-[00:16:08 -136501.261504] Model parameter optimization (eps = 1.000000)
-[00:16:08 -136500.937735] SLOW spr round 1 (radius: 5)
-[00:16:28 -136457.726781] SLOW spr round 2 (radius: 5)
-[00:16:44 -136452.079610] SLOW spr round 3 (radius: 10)
-[00:16:58 -136452.074340] SLOW spr round 4 (radius: 15)
-[00:17:26 -136452.074335] SLOW spr round 5 (radius: 20)
-[00:17:54 -136452.074335] SLOW spr round 6 (radius: 25)
-[00:18:03 -136452.074335] Model parameter optimization (eps = 0.100000)
-
-[00:18:04] [worker #0] ML tree search #7, logLikelihood: -136452.064127
-
-[00:18:04 -194598.878938] Initial branch length optimization
-[00:18:05 -168156.307312] Model parameter optimization (eps = 10.000000)
-[00:18:09 -168048.577618] AUTODETECT spr round 1 (radius: 5)
-[00:18:17 -149676.644551] AUTODETECT spr round 2 (radius: 10)
-[00:18:24] [worker #1] ML tree search #8, logLikelihood: -136446.522594
-[00:18:38 -139739.400150] AUTODETECT spr round 3 (radius: 15)
-[00:19:14 -139246.973411] AUTODETECT spr round 4 (radius: 20)
-[00:19:35 -139246.266189] AUTODETECT spr round 5 (radius: 25)
-[00:19:38 -139246.147864] SPR radius for FAST iterations: 25 (autodetect)
-[00:19:38 -139246.147864] Model parameter optimization (eps = 3.000000)
-[00:19:40 -139240.592977] FAST spr round 1 (radius: 25)
-[00:19:56 -136545.788067] FAST spr round 2 (radius: 25)
-[00:20:06 -136497.249290] FAST spr round 3 (radius: 25)
-[00:20:15 -136470.992319] FAST spr round 4 (radius: 25)
-[00:20:22 -136466.686576] Model parameter optimization (eps = 1.000000)
-[00:20:23 -136466.464478] SLOW spr round 1 (radius: 5)
-[00:20:42 -136461.270926] SLOW spr round 2 (radius: 10)
-[00:20:56 -136461.268767] SLOW spr round 3 (radius: 15)
-[00:21:23 -136461.268758] SLOW spr round 4 (radius: 20)
-[00:21:51 -136461.268758] SLOW spr round 5 (radius: 25)
-[00:22:02 -136461.268758] Model parameter optimization (eps = 0.100000)
-
-[00:22:02] [worker #0] ML tree search #9, logLikelihood: -136461.259945
-
-[00:22:02 -145858.831712] Initial branch length optimization
-[00:22:03 -137547.543547] Model parameter optimization (eps = 10.000000)
-[00:22:06 -137420.753477] AUTODETECT spr round 1 (radius: 5)
-[00:22:14 -136574.994957] AUTODETECT spr round 2 (radius: 10)
-[00:22:35 -136574.936036] SPR radius for FAST iterations: 5 (autodetect)
-[00:22:35 -136574.936036] Model parameter optimization (eps = 3.000000)
-[00:22:36 -136573.251855] FAST spr round 1 (radius: 5)
-[00:22:46 -136500.960104] FAST spr round 2 (radius: 5)
-[00:22:55 -136483.094778] FAST spr round 3 (radius: 5)
-[00:23:01] [worker #1] ML tree search #10, logLikelihood: -136479.377025
-[00:23:02 -136478.864209] Model parameter optimization (eps = 1.000000)
-[00:23:03 -136478.759737] SLOW spr round 1 (radius: 5)
-[00:23:21 -136457.242729] SLOW spr round 2 (radius: 5)
-[00:23:37 -136451.140295] SLOW spr round 3 (radius: 10)
-[00:23:50 -136451.138380] SLOW spr round 4 (radius: 15)
-[00:24:19 -136451.138379] SLOW spr round 5 (radius: 20)
-[00:24:46 -136451.138379] SLOW spr round 6 (radius: 25)
-[00:24:56 -136451.138379] Model parameter optimization (eps = 0.100000)
-
-[00:24:57] [worker #0] ML tree search #11, logLikelihood: -136451.134693
-
-[00:24:57 -145353.681948] Initial branch length optimization
-[00:24:57 -137219.686313] Model parameter optimization (eps = 10.000000)
-[00:25:00 -137092.011387] AUTODETECT spr round 1 (radius: 5)
-[00:25:08 -136512.924283] AUTODETECT spr round 2 (radius: 10)
-[00:25:29 -136512.445619] AUTODETECT spr round 3 (radius: 15)
-[00:25:59 -136512.413391] SPR radius for FAST iterations: 10 (autodetect)
-[00:25:59 -136512.413391] Model parameter optimization (eps = 3.000000)
-[00:26:00 -136510.871894] FAST spr round 1 (radius: 10)
-[00:26:11 -136478.710359] FAST spr round 2 (radius: 10)
-[00:26:20 -136472.545085] Model parameter optimization (eps = 1.000000)
-[00:26:21 -136472.448568] SLOW spr round 1 (radius: 5)
-[00:26:30] [worker #1] ML tree search #12, logLikelihood: -136455.070586
-[00:26:41 -136453.024198] SLOW spr round 2 (radius: 5)
-[00:26:58 -136444.143888] SLOW spr round 3 (radius: 10)
-[00:27:12 -136444.132390] SLOW spr round 4 (radius: 15)
-[00:27:41 -136444.132271] SLOW spr round 5 (radius: 20)
-[00:28:08 -136444.132269] SLOW spr round 6 (radius: 25)
-[00:28:19 -136444.132269] Model parameter optimization (eps = 0.100000)
-
-[00:28:20] [worker #0] ML tree search #13, logLikelihood: -136444.130420
-
-[00:28:20 -145584.479113] Initial branch length optimization
-[00:28:20 -137406.381446] Model parameter optimization (eps = 10.000000)
-[00:28:23 -137278.560443] AUTODETECT spr round 1 (radius: 5)
-[00:28:32 -136593.895200] AUTODETECT spr round 2 (radius: 10)
-[00:28:54 -136539.093114] AUTODETECT spr round 3 (radius: 15)
-[00:29:21] [worker #1] ML tree search #14, logLikelihood: -136480.361502
-[00:29:26 -136539.003363] SPR radius for FAST iterations: 10 (autodetect)
-[00:29:26 -136539.003363] Model parameter optimization (eps = 3.000000)
-[00:29:26 -136537.533756] FAST spr round 1 (radius: 10)
-[00:29:37 -136515.208644] FAST spr round 2 (radius: 10)
-[00:29:46 -136509.181149] Model parameter optimization (eps = 1.000000)
-[00:29:47 -136509.091525] SLOW spr round 1 (radius: 5)
-[00:30:08 -136455.825355] SLOW spr round 2 (radius: 5)
-[00:30:25 -136450.767026] SLOW spr round 3 (radius: 10)
-[00:30:39 -136450.759568] SLOW spr round 4 (radius: 15)
-[00:31:07 -136450.759559] SLOW spr round 5 (radius: 20)
-[00:31:35 -136450.759558] SLOW spr round 6 (radius: 25)
-[00:31:44 -136450.759558] Model parameter optimization (eps = 0.100000)
-
-[00:31:44] [worker #0] ML tree search #15, logLikelihood: -136450.755910
-
-[00:31:44 -145430.027979] Initial branch length optimization
-[00:31:45 -137186.306933] Model parameter optimization (eps = 10.000000)
-[00:31:48 -137059.335336] AUTODETECT spr round 1 (radius: 5)
-[00:31:56 -136495.826470] AUTODETECT spr round 2 (radius: 10)
-[00:32:16 -136495.784463] SPR radius for FAST iterations: 5 (autodetect)
-[00:32:16 -136495.784463] Model parameter optimization (eps = 3.000000)
-[00:32:17 -136494.111705] FAST spr round 1 (radius: 5)
-[00:32:26 -136483.986979] FAST spr round 2 (radius: 5)
-[00:32:34 -136478.137472] Model parameter optimization (eps = 1.000000)
-[00:32:35 -136478.046270] SLOW spr round 1 (radius: 5)
-[00:32:54] [worker #1] ML tree search #16, logLikelihood: -136455.450690
-[00:32:55 -136448.337422] SLOW spr round 2 (radius: 5)
-[00:33:12 -136444.983699] SLOW spr round 3 (radius: 10)
-[00:33:26 -136444.979931] SLOW spr round 4 (radius: 15)
-[00:33:54 -136444.979929] SLOW spr round 5 (radius: 20)
-[00:34:22 -136444.979929] SLOW spr round 6 (radius: 25)
-[00:34:30 -136444.979929] Model parameter optimization (eps = 0.100000)
-
-[00:34:31] [worker #0] ML tree search #17, logLikelihood: -136444.977553
-
-[00:34:31 -145161.815616] Initial branch length optimization
-[00:34:31 -137105.040214] Model parameter optimization (eps = 10.000000)
-[00:34:34 -136975.487375] AUTODETECT spr round 1 (radius: 5)
-[00:34:42 -136619.250723] AUTODETECT spr round 2 (radius: 10)
-[00:35:04 -136602.337000] AUTODETECT spr round 3 (radius: 15)
-[00:35:35 -136602.130970] AUTODETECT spr round 4 (radius: 20)
-[00:36:01 -136602.120444] SPR radius for FAST iterations: 15 (autodetect)
-[00:36:01 -136602.120444] Model parameter optimization (eps = 3.000000)
-[00:36:02 -136600.913014] FAST spr round 1 (radius: 15)
-[00:36:14 -136498.078688] FAST spr round 2 (radius: 15)
-[00:36:23 -136489.054444] Model parameter optimization (eps = 1.000000)
-[00:36:23 -136488.988233] SLOW spr round 1 (radius: 5)
-[00:36:26] [worker #1] ML tree search #18, logLikelihood: -136453.049311
-[00:36:43 -136465.485165] SLOW spr round 2 (radius: 5)
-[00:36:59 -136464.168694] SLOW spr round 3 (radius: 10)
-[00:37:13 -136464.168142] SLOW spr round 4 (radius: 15)
-[00:37:40 -136464.168136] SLOW spr round 5 (radius: 20)
-[00:38:07 -136464.168136] SLOW spr round 6 (radius: 25)
-[00:38:19 -136464.168136] Model parameter optimization (eps = 0.100000)
-
-[00:38:20] [worker #0] ML tree search #19, logLikelihood: -136464.165636
-
-[00:40:26] [worker #1] ML tree search #20, logLikelihood: -136507.165081
+[00:43:13] [worker #0] Bootstrap tree #1, logLikelihood: -138312.325228
+[00:43:53] [worker #1] Bootstrap tree #2, logLikelihood: -129393.032576
+[00:45:58] [worker #0] Bootstrap tree #3, logLikelihood: -140498.675225
+[00:46:23] [worker #1] Bootstrap tree #4, logLikelihood: -141088.892566
+[00:48:23] [worker #1] Bootstrap tree #6, logLikelihood: -140138.805714
+[00:48:41] [worker #0] Bootstrap tree #5, logLikelihood: -133678.707077
+[00:50:54] [worker #1] Bootstrap tree #8, logLikelihood: -143729.765091
+[00:51:11] [worker #0] Bootstrap tree #7, logLikelihood: -139061.105399
+[00:53:33] [worker #1] Bootstrap tree #10, logLikelihood: -134002.389962
+[00:53:57] [worker #0] Bootstrap tree #9, logLikelihood: -142631.404834
+[00:56:08] [worker #1] Bootstrap tree #12, logLikelihood: -136901.707937
+[00:56:28] [worker #0] Bootstrap tree #11, logLikelihood: -138308.072804
+[00:58:34] [worker #1] Bootstrap tree #14, logLikelihood: -136529.277318
+[00:59:09] [worker #0] Bootstrap tree #13, logLikelihood: -132847.528148
+[01:00:48] [worker #1] Bootstrap tree #16, logLikelihood: -137465.021781
+[01:01:36] [worker #0] Bootstrap tree #15, logLikelihood: -135836.926836
+[01:03:30] [worker #1] Bootstrap tree #18, logLikelihood: -126414.899837
+[01:04:26] [worker #0] Bootstrap tree #17, logLikelihood: -137256.887799
+[01:06:25] [worker #1] Bootstrap tree #20, logLikelihood: -143851.255259
+[01:07:33] [worker #0] Bootstrap tree #19, logLikelihood: -130873.625500
 
 Optimized model parameters:
 
    Partition 0: noname
    Rate heterogeneity: NONE
-   P-inv (ML): 0.009803
+   P-inv (ML): 0.012853
    Base frequencies (user): 0.010568 0.061967 0.056818 0.085023 0.028785 0.021397 0.019943 0.013757 0.032106 0.034478 0.019052 0.008212 0.028202 0.009630 0.022434 0.063990 0.037359 0.011973 0.008423 0.022837 0.016948 0.008127 0.026998 0.054863 0.033592 0.029384 0.053961 0.033566 0.138093 0.007516 
    Substitution rates (user): 0.029210 0.037083 0.030648 0.091674 0.035523 0.031090 0.058567 0.036928 0.041917 0.025293 0.048076 0.035628 0.052329 0.037213 0.032194 0.027806 0.129167 0.054431 0.034539 0.038390 0.033578 0.024877 0.028710 0.049510 0.079411 0.029139 0.040833 0.029448 0.053557 0.045676 0.032307 0.026660 0.026903 0.031003 0.025244 0.042916 0.022675 0.044313 0.032179 0.038827 0.021974 0.020865 0.023851 0.078324 0.030948 0.021889 0.021843 0.030389 0.048672 0.047278 0.019204 0.036048 0.030503 0.019336 0.025691 0.025841 0.030216 0.023550 0.037387 0.032204 0.021988 0.022448 0.081650 0.022676 0.050910 0.029154 0.045531 0.017473 0.020250 0.020222 0.056156 0.034761 0.019231 0.013323 0.031298 0.104472 0.082017 0.015315 0.068291 0.025071 0.020498 0.016351 0.021948 0.030511 0.031133 0.031200 0.032568 0.031459 0.022145 0.029974 0.020939 0.032377 0.022495 0.027230 0.027651 0.039141 0.025108 0.030521 0.026822 0.026841 0.023043 0.022137 0.022442 0.031527 0.023473 0.029898 0.028045 0.031317 0.047205 0.032138 0.061681 0.021415 0.041699 0.037061 0.069918 0.016951 0.027169 0.022702 0.030266 0.063616 0.031665 0.022898 0.066720 0.040699 0.022322 0.033752 0.018684 0.016686 0.029196 0.051286 0.048830 0.034829 0.028055 0.029192 0.036712 0.052484 0.046203 0.034284 0.077441 0.015762 0.065818 0.022118 0.022838 0.053031 0.030869 0.025526 0.026532 0.030815 0.017540 0.026654 0.016560 0.014116 0.031400 0.048130 0.021283 0.037066 0.031459 0.036573 0.091373 0.048027 0.024151 0.028543 0.047108 0.119034 0.056950 0.031531 0.017909 0.032522 0.028982 0.042487 0.024455 0.042599 0.030511 0.035772 0.041941 0.032696 0.028469 0.059454 0.029255 0.076419 0.037394 0.085821 0.022573 0.072611 0.017956 0.065006 0.023152 0.050019 0.036702 0.036058 0.022218 0.054761 0.050867 0.036746 0.030823 0.019662 0.017141 0.039008 0.028441 0.041136 0.032165 0.082298 0.036624 0.068275 0.022561 0.096511 0.034792 0.071489 0.017544 0.019703 0.020019 0.052783 0.036515 0.018954 0.013223 0.031923 0.066868 0.050267 0.017572 0.100890 0.025666 0.020716 0.017159 0.020738 0.035904 0.010869 0.034153 0.015600 0.028588 0.062712 0.034731 0.018870 0.030057 0.037789 0.022130 0.026557 0.011778 0.010557 0.037690 0.032523 0.024585 0.037096 0.049706 0.035299 0.046840 0.034508 0.133789 0.017708 0.009209 0.018867 0.055176 0.035778 0.012925 0.024166 0.034784 0.101308 0.117254 0.016166 0.056769 0.049557 0.018476 0.027552 0.019686 0.025430 0.044521 0.039581 0.021311 0.032453 0.030003 0.055797 0.033586 0.034168 0.031572 0.037228 0.028399 0.032645 0.040709 0.043686 0.028727 0.061531 0.037700 0.132559 0.022660 0.013300 0.020674 0.044646 0.048007 0.017022 0.029447 0.038947 0.083486 0.087236 0.017806 0.082633 0.062004 0.020191 0.033721 0.020602 0.034702 0.114338 0.027682 0.021443 0.060128 0.251395 0.230951 0.024905 0.019621 0.015975 0.034997 0.021896 0.045248 0.029528 0.044135 0.032471 0.036485 0.029543 0.020688 0.026686 0.162436 0.085208 0.021845 0.009498 0.009162 0.034258 0.028578 0.021825 0.040186 0.024515 0.032636 0.029033 0.018691 0.032270 0.029127 0.029028 0.016077 0.018771 0.018914 0.058455 0.021299 0.031721 0.029211 0.035263 0.047577 0.032591 0.028744 0.021484 0.022123 0.031216 0.063429 0.060285 0.017262 0.040354 0.028246 0.017271 0.021938 0.019785 0.028236 0.049150 0.046603 0.042095 0.042315 0.032416 0.027872 0.044315 0.113707 0.027394 0.051650 0.029166 0.049912 0.154939 0.024626 0.014929 0.012803 0.034657 0.025324 0.032380 0.030969 0.035165 0.032255 0.043119 0.025110 0.021807 0.023862 0.035025 0.015883 0.062053 0.029363 0.054495 0.032731 0.025184 0.033833 0.031882 0.018558 0.034488 0.040346 0.020101 0.031571 0.020300 0.029666 0.161036 0.014088 0.047721 0.043738 0.017633 0.024884 0.020349 0.026454 0.014343 0.037606 0.049975 0.017745 0.027158 0.020799 0.021416 0.019282 0.028835 0.032658 0.039702 0.044136 0.031709 0.030171 0.024245 0.020249 0.021455 0.045841 0.027602 0.063614 0.029267 0.032866 0.030778 0.028268 0.030217 0.037091 0.048220 0.037191 
 
 
-Final LogLikelihood: -136439.841113
+Final LogLikelihood: -136478.162049
 
-AIC score: 273467.682226 / AICc score: 273576.639513 / BIC score: 275097.248829
+AIC score: 273544.324098 / AICc score: 273660.975074 / BIC score: 275157.058631
 Free parameters (model + branch lengths): 294
 
 Best ML tree saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.bestTree
 All ML trees saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.mlTrees
+Best ML tree with Felsenstein bootstrap (FBP) support values saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.support
 Optimized model saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.bestModel
+Bootstrap trees saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.bootstraps
 
 Execution log saved to: /work/aleshina/foldtree2/results/ORF1b_astro_bastro_hpc/final_30char_contacts_aa_encoder_full_epoch_52_.raxml.log
 
-Analysis started: 03-Dec-2026 16:16:20 / finished: 03-Dec-2026 16:56:47
+Analysis started: 04-Dec-2026 16:46:56 / finished: 04-Dec-2026 17:54:29
 
-Elapsed time: 2426.573 seconds
+Elapsed time: 4053.154 seconds
 
